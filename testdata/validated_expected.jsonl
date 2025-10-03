@@ -1,0 +1,2 @@
+{"filename": "doc1.txt", "source": "test", "text": "สวัสดีโลก", "char_count": 9, "checksum": "8fd082d0d929555190b02d150744da1f50989623d773131a18ee1dc6ced6837f", "status": "validated", "processed_at": "2025-09-16T03:00:00Z"}
+{"filename": "doc14.txt", "source": "test", "text": "นี่คือข้อมูลทดสอบภาษาไทย", "word_count": 5, "char_count": 24, "checksum": "e542e1417a4f218d489e093a49bf24d4ac40e1fb16ef2b32101213b18f50a0f4", "status": "validated", "processed_at": "2025-09-16T10:15:30+07:00"}
